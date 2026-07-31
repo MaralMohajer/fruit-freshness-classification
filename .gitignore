@@ -1,0 +1,19 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Downloaded datasets and generated model artifacts
+data/FRUIT-16K/
+data/fruit_16k/
+data/*.zip
+*.h5
+*.keras
+*.pkl
+*.joblib
